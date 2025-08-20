@@ -1,0 +1,33 @@
+:root {
+    --yellow: hsl(47, 88%, 63%);
+    --black: hsl(0, 0%, 7%);
+    --slate: hsl(0, 0%, 42%);
+    --white:  hsl(0, 0%, 100%);
+}
+
+body {
+    background-color: var(--yellow);
+    font-family: figtree, serif;
+}
+
+.card {
+    background-color: var(--white);
+    border: solid var(--black) .15em;
+    color: var(--black);
+}
+
+.tag {
+    background-color: var(--yellow);
+    font-weight: 500;
+}
+
+.blurb {
+    color: var(--slate);
+}
+
+.attribution { 
+    font-size: 11px; text-align: center; 
+}
+.attribution a { 
+    color: hsl(228, 45%, 44%); 
+}
